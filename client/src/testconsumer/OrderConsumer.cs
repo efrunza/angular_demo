@@ -9,6 +9,7 @@ public class OrderConsumer
 
     public async Task Consume(OrderSubmitted message)
     {
+         // Process the submitted order.
         await _repository.UpdateOrderAsync(message.OrderId);
     }
 }
